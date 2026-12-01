@@ -5,7 +5,25 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:14:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:56:52 +0000</lastBuildDate>
+    <item>
+      <title>Replication Data for: Hidden diversity in tropical invertebrate communities associated with tank bromeliads</title>
+      <link>https://doi.org/10.5683/SP4/NFXP24</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/NFXP24</guid>
+      <pubDate>Mon, 30 Nov 2026 19:26:47 +0000</pubDate>
+      <dc:creator>Páez-Rosales, Nadia B.; Sandoval-Acuña, Pablo; Ware, Jessica L. et al.</dc:creator>
+      <category>Srivastava Lab</category>
+      <description>Tropical ecosystems and small organisms remain strongly underrepresented in biodiversity knowledge, despite containing much of the world's diversity. In freshwater invertebrate communities, most biodiversity data are derived from rapid assessments based on coarse morphological identifications, even though these systems often contain high levels of cryptic diversity. Using the invertebrate…</description>
+    </item>
+    <item>
+      <title>Checklist for Research Pubilcation Data Deposits</title>
+      <link>https://doi.org/10.5683/SP4/W1XLYD</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/W1XLYD</guid>
+      <pubDate>Mon, 30 Nov 2026 17:32:17 +0000</pubDate>
+      <dc:creator>Vis-Dunbar, Mathew</dc:creator>
+      <category>Biodiversity and Landscape Ecology Research Facility</category>
+      <description>With an increase in demand for barrier free access to research data, as articulated in the FAIR Principles, there is a need to evaluate the FAIRness of research data deposits. Judging the FAIRness of any data deposit is both an objective and subjective process; the latter necessitating tools that are (i) contextualized to the goals of the data depositing activity, and (ii) descriptive in nature,…</description>
+    </item>
     <item>
       <title>University of British Columbia Library guide: Data de-identification (Methods)</title>
       <link>https://doi.org/10.5683/SP4/SZYQND</link>
@@ -167,24 +185,6 @@
       <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, introduces the importance of README files in documenting research data for long-term access and reuse. Designed for graduate students, researchers, and staff, the guide provides practical guidance for creating clear, consistent, and useful data documentation. Users will learn how to identify the…</description>
-    </item>
-    <item>
-      <title>Supplemental material for: Post-partum mood states of dairy cows: effects of separation from the calf and consistency over time</title>
-      <link>https://doi.org/10.5683/SP4/MM4DU0</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/MM4DU0</guid>
-      <pubDate>Mon, 16 Nov 2026 19:57:35 +0000</pubDate>
-      <dc:creator>Suchon, Malina; Weary, Daniel; von Keyserlingk, Marina AG</dc:creator>
-      <category>UBC General Research Data Collection</category>
-      <description>Following calving, dairy cows are exposed to multiple stressors, including pain, unstable social groups and separation from their calf. How these stressors affect mood states and how such effects evolve over time remain poorly understood. We investigated the effects of cow-calf contact duration before separation and time post-calving on dairy cows’ mood states, assessed through reward sensitivity…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: File naming</title>
-      <link>https://doi.org/10.5683/SP4/SP73CF</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/SP73CF</guid>
-      <pubDate>Sat, 14 Nov 2026 00:13:01 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This practical guide, created by the University of British Columbia (UBC) Library Research Data Management team, introduces strategies for consistent and meaningful file naming to support better research organization, collaboration, and long-term data reuse. Designed for graduate students, researchers, and staff, this guide helps researchers avoid common pitfalls and adopt best practices in their…</description>
     </item>
   </channel>
 </rss>
