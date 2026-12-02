@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:18:21 +0000</lastBuildDate>
+    <item>
+      <title>Data for: Intermanual transfer in the planning and execution of a novel motor skill after motor imagery, observation, or physical practice</title>
+      <link>https://doi.org/10.5683/SP4/HBINSJ</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/HBINSJ</guid>
+      <pubDate>Tue, 01 Dec 2026 17:37:16 +0000</pubDate>
+      <dc:creator>Hodges, Nicola; Kraeutner, Sarah; Pond, AnnaMae et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>The presence and amount of intermanual transfer informs about the nature of learning and what has been encoded following practice. Low transfer indicates that actions are strongly encoded in terms of their motor coordinates. There is debate about whether covert forms of practice, such as motor imagery and observational practice, lead to effector-specific encoding. Here we compared three groups,…</description>
+    </item>
     <item>
       <title>Replication Data for: Hidden diversity in tropical invertebrate communities associated with tank bromeliads</title>
       <link>https://doi.org/10.5683/SP4/NFXP24</link>
@@ -176,15 +185,6 @@
       <dc:creator>Hunter, Michael; Ghezzi, Hans; Jain, Asmita et al.</dc:creator>
       <category>Tropini Lab Dataverse </category>
       <description>A widely used approach for estimating bacterial growth rates is the origin-to-terminus ratio, or peak-to-trough ratio (PTR), which estimates DNA replication activity from origin and terminus copy numbers. Although PTR is theoretically related to bacterial growth rate, it is often compared with, or used to reason about, changes in population size, which reflect the balance between cell division…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: README files</title>
-      <link>https://doi.org/10.5683/SP4/VCP9BO</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/VCP9BO</guid>
-      <pubDate>Wed, 18 Nov 2026 03:05:17 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, introduces the importance of README files in documenting research data for long-term access and reuse. Designed for graduate students, researchers, and staff, the guide provides practical guidance for creating clear, consistent, and useful data documentation. Users will learn how to identify the…</description>
     </item>
   </channel>
 </rss>
