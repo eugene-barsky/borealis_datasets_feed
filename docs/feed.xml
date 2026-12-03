@@ -5,7 +5,79 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:18:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:10:27 +0000</lastBuildDate>
+    <item>
+      <title>University of British Columbia Library research data management: comprehensive guide</title>
+      <link>https://doi.org/10.5683/SP4/QUBZGT</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/QUBZGT</guid>
+      <pubDate>Wed, 02 Dec 2026 23:13:21 +0000</pubDate>
+      <dc:creator>Barsky, Eugene; Choy, Vanessa; Hu, Billie et al.</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>This guide offers a practical introduction to research data management (RDM) for graduate students, research assistants and researchers who want to strengthen their data management skills. Created by the University of British Columbia (UBC) Research Data Management team, it follows the research data lifecycle from planning to preservation and shows how small, consistent habits make research data…</description>
+    </item>
+    <item>
+      <title>University of British Columbia Library guide: Where to deposit data</title>
+      <link>https://doi.org/10.5683/SP4/KOMEGO</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/KOMEGO</guid>
+      <pubDate>Wed, 02 Dec 2026 23:12:56 +0000</pubDate>
+      <dc:creator>Barsky, Eugene</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>This two-page guide, created by the University of British Columbia (UBC) Research Data Management team, helps graduate students, faculty and research staff decide where to deposit a completed dataset so that others can find, cite and reuse it. A short decision tree asks whether the data is ready to share, whether a journal, funder or research community expects a particular repository, whether the…</description>
+    </item>
+    <item>
+      <title>University of British Columbia Borealis deposit guidelines</title>
+      <link>https://doi.org/10.5683/SP4/VVHJZJ</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/VVHJZJ</guid>
+      <pubDate>Wed, 02 Dec 2026 23:12:26 +0000</pubDate>
+      <dc:creator>Barsky, Eugene</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>These guidelines set out best practices for researchers at the University of British Columbia (UBC) who deposit, archive and publish research data in UBC Borealis. They explain what depositors are expected to do: choose which files to keep, include raw as well as processed data where possible, and provide enough documentation for others, or their future selves, to understand, reproduce and reuse…</description>
+    </item>
+    <item>
+      <title>University of British Columbia Borealis deaccession guidelines</title>
+      <link>https://doi.org/10.5683/SP4/YB7CLR</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/YB7CLR</guid>
+      <pubDate>Wed, 02 Dec 2026 23:11:57 +0000</pubDate>
+      <dc:creator>Barsky, Eugene</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>These guidelines explain when and how datasets can be deaccessioned, removed or suppressed from UBC Borealis, and who makes those decisions. They distinguish the two levels of deaccession that Borealis allows. UBC's institutional administrators can deaccession a dataset or one of its versions, which hides its files and detailed metadata but keeps a public tombstone page with the citation and the…</description>
+    </item>
+    <item>
+      <title>University of British Columbia Library guide: Comprehensive data management plans (Post-award)</title>
+      <link>https://doi.org/10.5683/SP4/6HDO1Z</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/6HDO1Z</guid>
+      <pubDate>Wed, 02 Dec 2026 23:11:33 +0000</pubDate>
+      <dc:creator>Barsky, Eugene</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>This comprehensive guide helps researchers write a detailed data management plan (DMP) at the post-funding stage. It was created by the University of British Columbia (UBC) Research Data Management team for graduate students, faculty and research teams in all disciplines. Under the DMP Assistant, the free, bilingual tool maintained by the Digital Research Alliance of Canada. Its eight focused…</description>
+    </item>
+    <item>
+      <title>Supplemental Data for: Diversity of non-protein amino acids across plants is associated with growth conditions and life-history strategies more than phylogenetic relatedness.</title>
+      <link>https://doi.org/10.5683/SP4/RRWAHO</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/RRWAHO</guid>
+      <pubDate>Wed, 02 Dec 2026 22:50:10 +0000</pubDate>
+      <dc:creator>Sandhu, Pawanjit K; Gaudet, Daniel; Solonenka, Julia T et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>Non-protein amino acids (npAAs) are metabolites characterized by a common NHx-R-COOH motif that play significant roles in signaling, nitrogen storage, metabolism and ecosystem interactions. Plants are estimated to produce hundreds of npAAs, however exact diversity, distribution and prevalence remain unknown. Using ultra-high-performance liquid-chromatography tandem mass spectrometry (UHPLC-MS/MS)…</description>
+    </item>
+    <item>
+      <title>Checklist for Research Publication Data Deposits</title>
+      <link>https://doi.org/10.5683/SP4/W1XLYD</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/W1XLYD</guid>
+      <pubDate>Wed, 02 Dec 2026 17:15:19 +0000</pubDate>
+      <dc:creator>Vis-Dunbar, Mathew</dc:creator>
+      <category>Biodiversity and Landscape Ecology Research Facility</category>
+      <description>With an increase in demand for barrier free access to research data, as articulated in the FAIR Principles, there is a need to evaluate the FAIRness of research data deposits. Judging the FAIRness of any data deposit is both an objective and subjective process; the latter necessitating tools that are (i) contextualized to the goals of the data depositing activity, and (ii) descriptive in nature,…</description>
+    </item>
+    <item>
+      <title>Supplementary data for: "The Paradox of Progress: dairy value chain actors' perspectives on cow-calf contact and industry-level change"</title>
+      <link>https://doi.org/10.5683/SP4/EJQSBT</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/EJQSBT</guid>
+      <pubDate>Wed, 02 Dec 2026 16:45:02 +0000</pubDate>
+      <dc:creator>Bolton, Sarah; Morabito, Emily; Kotwal, Viya et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>Cow-calf contact (CCC) dairy systems are receiving increasing attention on account of potential benefits to public acceptance and animal welfare. However, implementation of these systems presents challenges when it comes to technical feasibility and profitability. We conducted semi-structured interviews with Canadian dairy value chain actors, seeking to understand how participants understand CCC…</description>
+    </item>
     <item>
       <title>Data for: Intermanual transfer in the planning and execution of a novel motor skill after motor imagery, observation, or physical practice</title>
       <link>https://doi.org/10.5683/SP4/HBINSJ</link>
@@ -23,15 +95,6 @@
       <dc:creator>Páez-Rosales, Nadia B.; Sandoval-Acuña, Pablo; Ware, Jessica L. et al.</dc:creator>
       <category>Srivastava Lab</category>
       <description>Tropical ecosystems and small organisms remain strongly underrepresented in biodiversity knowledge, despite containing much of the world's diversity. In freshwater invertebrate communities, most biodiversity data are derived from rapid assessments based on coarse morphological identifications, even though these systems often contain high levels of cryptic diversity. Using the invertebrate…</description>
-    </item>
-    <item>
-      <title>Checklist for Research Pubilcation Data Deposits</title>
-      <link>https://doi.org/10.5683/SP4/W1XLYD</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/W1XLYD</guid>
-      <pubDate>Mon, 30 Nov 2026 17:32:17 +0000</pubDate>
-      <dc:creator>Vis-Dunbar, Mathew</dc:creator>
-      <category>Biodiversity and Landscape Ecology Research Facility</category>
-      <description>With an increase in demand for barrier free access to research data, as articulated in the FAIR Principles, there is a need to evaluate the FAIRness of research data deposits. Judging the FAIRness of any data deposit is both an objective and subjective process; the latter necessitating tools that are (i) contextualized to the goals of the data depositing activity, and (ii) descriptive in nature,…</description>
     </item>
     <item>
       <title>University of British Columbia Library guide: Data de-identification (Methods)</title>
@@ -122,69 +185,6 @@
       <dc:creator>Barsky, Eugene; Choy, Vanessa</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, explores how licensing supports responsible sharing, reuse, and attribution of research data. Aimed at graduate students, researchers, and staff, the guide highlights best practices for applying data licenses that align with FAIR and open science principles within the Canadian data landscape.…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Data dictionaries</title>
-      <link>https://doi.org/10.5683/SP4/PUCDI0</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/PUCDI0</guid>
-      <pubDate>Wed, 25 Nov 2026 21:40:30 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This practical guide, created by the University of British Columbia (UBC) Library Research Data Management team, introduces the purpose and structure of a data dictionary to support clear, consistent, and reusable research data. Designed for graduate students, researchers, and staff, the guide emphasizes how data dictionaries enhance data documentation, sharing, and reuse. Users will learn how to…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Directory structures</title>
-      <link>https://doi.org/10.5683/SP4/ARNQNC</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/ARNQNC</guid>
-      <pubDate>Wed, 25 Nov 2026 21:35:43 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This practical guide, created by the University of British Columbia (UBC) Library Research Data Management team, focuses on strategies for organizing research data using clear and logical directory structures. Designed for graduate students, researchers, and staff, the guide helps users manage files more effectively to support collaboration, reproducibility, and long-term data stewardship. Users…</description>
-    </item>
-    <item>
-      <title>Data from: Linking predator-prey diel activity to the timing of predation</title>
-      <link>https://doi.org/10.5683/SP4/HNK8K4</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/HNK8K4</guid>
-      <pubDate>Thu, 19 Nov 2026 16:52:57 +0000</pubDate>
-      <dc:creator>Gaynor, Kaitlyn; Ferraro, Kristy; Smith, Justine et al.</dc:creator>
-      <category>UBC Dryad2Dataverse</category>
-      <description>Abstract This dataset contains a NetLogo program for running the Agent-Based Model presented in the manuscript, results of the simulations presented in the manuscript, and R code for summarizing these results and reproducing figures. Manuscript abstract: Time is a key ecological resource, and the partitioning of time among species can stabilize ecological interactions, including predation. Over…</description>
-    </item>
-    <item>
-      <title>Data and code from: Local and landscape drivers of wintering Neotropical migratory bird communities in Oaxaca, Mexico</title>
-      <link>https://doi.org/10.5683/SP4/UHJVTK</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/UHJVTK</guid>
-      <pubDate>Thu, 19 Nov 2026 16:49:41 +0000</pubDate>
-      <dc:creator>Wilson, Scott; Gómez-Villaverde, Sergio; English, Simon et al.</dc:creator>
-      <category>UBC Dryad2Dataverse</category>
-      <description>Abstract The dataset includes bird point count information collected with distance sampling, survey-level information and site-level environmental covariates from a three-year study (2020-2022) of overwintering migratory birds in Oaxaca, Mexico. The data were collected to investigate the influence of local habitat characteristics, landscape-level forest cover, elevation and clustering behaviour…</description>
-    </item>
-    <item>
-      <title>Data from: Earlier and increased growth of tundra willows after a decade of growth in a warmer common garden environment</title>
-      <link>https://doi.org/10.5683/SP4/UXMOAJ</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/UXMOAJ</guid>
-      <pubDate>Thu, 19 Nov 2026 16:45:20 +0000</pubDate>
-      <dc:creator>Anderson, Madelaine Jean Robertson; Myers-Smith, Isla H.; Zaja, Erica et al.</dc:creator>
-      <category>UBC Dryad2Dataverse</category>
-      <description>Abstract Capturing the pace of plant responses to global change depends critically on disentangling the processes underlying trait change, because plastic responses to the environment can be faster, while genetic adaptation progresses more slowly. Given that the Arctic is warming rapidly, and woody shrubs are the canopy-forming species in tundra ecosystems, understanding if shrubs will respond…</description>
-    </item>
-    <item>
-      <title>Data from: Evolutionary rescue in a consumer-resource system</title>
-      <link>https://doi.org/10.5683/SP4/FZCKDM</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/FZCKDM</guid>
-      <pubDate>Thu, 19 Nov 2026 16:26:22 +0000</pubDate>
-      <dc:creator>Hasan, Asad; Whitlock, Michael</dc:creator>
-      <category>UBC Dryad2Dataverse</category>
-      <description>Abstract Evolutionary rescue refers to the process by which a population that is declining towards extinction due to an environmental stressor adapts to said stressor, recovering in population size. Previous models of evolutionary rescue have typically modelled density-dependence using simple logistic growth-type models, assuming that an environmental change either affects the intrinsic growth…</description>
-    </item>
-    <item>
-      <title>Supplemental data for: Cell death and growth dynamics shape DNA-replication-based estimates of microbial growth</title>
-      <link>https://doi.org/10.5683/SP3/QXMR2I</link>
-      <guid isPermaLink="false">doi:10.5683/SP3/QXMR2I</guid>
-      <pubDate>Wed, 18 Nov 2026 17:17:54 +0000</pubDate>
-      <dc:creator>Hunter, Michael; Ghezzi, Hans; Jain, Asmita et al.</dc:creator>
-      <category>Tropini Lab Dataverse </category>
-      <description>A widely used approach for estimating bacterial growth rates is the origin-to-terminus ratio, or peak-to-trough ratio (PTR), which estimates DNA replication activity from origin and terminus copy numbers. Although PTR is theoretically related to bacterial growth rate, it is often compared with, or used to reason about, changes in population size, which reflect the balance between cell division…</description>
     </item>
   </channel>
 </rss>
