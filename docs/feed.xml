@@ -5,7 +5,34 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:10:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:53:29 +0000</lastBuildDate>
+    <item>
+      <title>iixsatimutilh - We Are Medicine For Each Other</title>
+      <link>https://doi.org/10.5683/SP3/JHQXDT</link>
+      <guid isPermaLink="false">doi:10.5683/SP3/JHQXDT</guid>
+      <pubDate>Thu, 03 Dec 2026 23:10:13 +0000</pubDate>
+      <dc:creator>Coblenz, Carter; Herr, Supreet; FahimiYeganeh, Farzad et al.</dc:creator>
+      <category>Community Health and Advocacy </category>
+      <description>A BC First Nation has identified an opportunity for general pharmacy and specialized Substance Use Disorder (SUD) services to be implemented and led by their community. They are currently building a SUD clinic with emphasis on integrating both Indigenous and Western models of care. The grounds of the project is being built around a local saying “iixsatimutilh” translating to “we are medicine for…</description>
+    </item>
+    <item>
+      <title>UBC Botanical Garden Nature Vancouver Long-term Monthly Tree Swallow Nest Box Monitoring (2016-2026)</title>
+      <link>https://doi.org/10.5683/SP3/E7I3EC</link>
+      <guid isPermaLink="false">doi:10.5683/SP3/E7I3EC</guid>
+      <pubDate>Thu, 03 Dec 2026 21:20:32 +0000</pubDate>
+      <dc:creator>Bev Ramey; Tara Moreau; Adriana Lopez Villalobos</dc:creator>
+      <category>UBC Botanical Garden Collection</category>
+      <description>This dataset contains long-term monitoring records of bird nest boxes at the UBC Botanical Garden, covering the nesting seasons from 2016 to 2026. Nest boxes were originally installed around 2012 through a CWS (Canadian Wildlife Service) grant, with consistent annual cleaning starting in winter 2017. Surveys coordinated by Bev Ramey (Nature Vancouver) and Tara Moreau (UBC Botanical Garden), data…</description>
+    </item>
+    <item>
+      <title>Data from: Collaborative camera-trap detection data set for pumas across Latin America</title>
+      <link>https://doi.org/10.5683/SP4/KDEB13</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/KDEB13</guid>
+      <pubDate>Thu, 03 Dec 2026 17:57:19 +0000</pubDate>
+      <dc:creator>Ohrens, Omar; Williams, Sara; Elbroch, L. Mark et al.</dc:creator>
+      <category>UBC Dryad2Dataverse</category>
+      <description>Abstract This dataset comprises a comprehensive collection of puma (Puma concolor) detections obtained from camera-trap surveys across Latin America, encompassing over 1,169,563 camera trap nights across 19 countries, spanning from northern Sonora, Mexico, to southern Patagonia, Chile. The compiled dataset includes 12,312 unique puma detections, together with associated sampling metadata and…</description>
+    </item>
     <item>
       <title>University of British Columbia Library research data management: comprehensive guide</title>
       <link>https://doi.org/10.5683/SP4/QUBZGT</link>
@@ -158,33 +185,6 @@
       <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, leads users through the process of depositing datasets into the UBC Borealis collection. Designed for graduate students, researchers, and staff, the guide provides extra tips for sharing and preserving data in alignment with institutional and funder requirements. Users will learn additional…</description>
-    </item>
-    <item>
-      <title>Depositing data in University of British Columbia Borealis: Quick guide</title>
-      <link>https://doi.org/10.5683/SP4/PTWBEX</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/PTWBEX</guid>
-      <pubDate>Wed, 25 Nov 2026 21:50:14 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This short guide, created by the University of British Columbia (UBC) Library Research Data Management team, walks users through the process of depositing datasets into the UBC Borealis collection. Designed for graduate students, researchers, and staff, the guide emphasizes best practices for sharing and preserving data in alignment with institutional and funder requirements. Users will learn how…</description>
-    </item>
-    <item>
-      <title>Depositing data in University of British Columbia Borealis: Role allocation</title>
-      <link>https://doi.org/10.5683/SP4/PSNEHZ</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/PSNEHZ</guid>
-      <pubDate>Wed, 25 Nov 2026 21:47:45 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This guide will help collection administrators control access and editing permissions for other users. As an extension of the University of British Columbia (UBC) Borealis guide for administrators, this guide outlines various roles with different levels of permissions commonly assigned to users. It also provides some examples of self-managed UBC Borealis collections.</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Licenses for research data</title>
-      <link>https://doi.org/10.5683/SP4/0MNWFS</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/0MNWFS</guid>
-      <pubDate>Wed, 25 Nov 2026 21:43:54 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, explores how licensing supports responsible sharing, reuse, and attribution of research data. Aimed at graduate students, researchers, and staff, the guide highlights best practices for applying data licenses that align with FAIR and open science principles within the Canadian data landscape.…</description>
     </item>
   </channel>
 </rss>
