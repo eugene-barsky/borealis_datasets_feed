@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:53:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:40:30 +0000</lastBuildDate>
+    <item>
+      <title>Early-Life Gut Inflammation Drives Sex-Dependent Shifts in the Microbiome-Endocrine-Brain Axis</title>
+      <link>https://doi.org/10.5683/SP3/9TCPQ0</link>
+      <guid isPermaLink="false">doi:10.5683/SP3/9TCPQ0</guid>
+      <pubDate>Sat, 05 Dec 2026 07:39:17 +0000</pubDate>
+      <dc:creator>Sullivan, Olivia; Sie, Claire; Ng, Katharine M. et al.</dc:creator>
+      <category>Tropini Lab Dataverse </category>
+      <description>Abstract: Despite recent advances in understanding the connection between the gut microbiota and the adult brain, there remains a wide knowledge gap in how gut inflammation impacts brain development. We hypothesized that intestinal inflammation in early life would negatively affect neurodevelopment through dysregulation of microbiota communication to the brain. We therefore developed a novel…</description>
+    </item>
     <item>
       <title>iixsatimutilh - We Are Medicine For Each Other</title>
       <link>https://doi.org/10.5683/SP3/JHQXDT</link>
@@ -176,15 +185,6 @@
       <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This guide will help users with specific permissions (such as data managers or curators) navigate Borealis to customize and control how their Dataverse (AKA "collection") looks and functions. Users will explore Borealis features such as creating and editing a collection, controlling access and editing permissions, setting up metadata entry templates, and more.</description>
-    </item>
-    <item>
-      <title>Depositing data in University of British Columbia Borealis: Extended guide</title>
-      <link>https://doi.org/10.5683/SP4/DX8VQ3</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/DX8VQ3</guid>
-      <pubDate>Wed, 25 Nov 2026 21:52:01 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This guide, created by the University of British Columbia (UBC) Library Research Data Management team, leads users through the process of depositing datasets into the UBC Borealis collection. Designed for graduate students, researchers, and staff, the guide provides extra tips for sharing and preserving data in alignment with institutional and funder requirements. Users will learn additional…</description>
     </item>
   </channel>
 </rss>
