@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:40:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:01:40 +0000</lastBuildDate>
+    <item>
+      <title>Data used in "Gravity Current Effects on Near-bed Boundary Layer Structure"</title>
+      <link>https://doi.org/10.5683/SP4/TPHIAF</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/TPHIAF</guid>
+      <pubDate>Sun, 06 Dec 2026 20:34:33 +0000</pubDate>
+      <dc:creator>Fan Wu; Richard Pawlowicz; Caixia Wang</dc:creator>
+      <category>Ocean Dynamics Laboratory</category>
+      <description>This archive contains processed oceanographic observations and MATLAB code supporting the manuscript "Gravity Current Effects on Near-Bed Boundary Layer Structure and Bottom Stress in the Strait of Georgia," submitted to the Journal of Geophysical Research: Oceans.</description>
+    </item>
     <item>
       <title>Early-Life Gut Inflammation Drives Sex-Dependent Shifts in the Microbiome-Endocrine-Brain Axis</title>
       <link>https://doi.org/10.5683/SP3/9TCPQ0</link>
@@ -176,15 +185,6 @@
       <dc:creator>Friesen, Hannah; Mayes, Jessica; Ensing, David J. et al.</dc:creator>
       <category>UBC General Research Data Collection</category>
       <description>As vineyards expand into regions of high conservation value, identifying management practices that mitigate their impacts on biodiversity is increasingly important. Here, we explore how ground-dwelling natural enemies vary in relation to organic or conventional management, local vegetation complexity, and surrounding landscape heterogeneity. We sampled spiders (Arachnida: Araneae) and carabid…</description>
-    </item>
-    <item>
-      <title>Depositing data in University of British Columbia Borealis: Administrators guide</title>
-      <link>https://doi.org/10.5683/SP4/DQSLEF</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/DQSLEF</guid>
-      <pubDate>Wed, 25 Nov 2026 22:03:39 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Hu, Billie; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This guide will help users with specific permissions (such as data managers or curators) navigate Borealis to customize and control how their Dataverse (AKA "collection") looks and functions. Users will explore Borealis features such as creating and editing a collection, controlling access and editing permissions, setting up metadata entry templates, and more.</description>
     </item>
   </channel>
 </rss>
