@@ -5,7 +5,25 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:56:58 +0000</lastBuildDate>
+    <item>
+      <title>Supplementary Materials for: "Reconsidering Visual Constraints for Sign Language Communication"</title>
+      <link>https://doi.org/10.5683/SP4/SXJ4QC</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/SXJ4QC</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:33 +0000</pubDate>
+      <dc:creator>Hall, Kathleen; Tkachman, Oksana</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>This document provides the supplementary materials (in particular, the statistical analyses) for "Reconsidering Visual Constraints for Sign Language Communication," by Kathleen Currie Hall and Oksana Tkachman. The paper is part of the proceedings for FEAST 2026 (Formal and Experimental Advances in Sign Language Theory), which took place in Amsterdam in July 2026. The abstract for the original…</description>
+    </item>
+    <item>
+      <title>Supplemental Data and Code for: Comparing Automated Text-Matching and Natural Language Processing Approaches for Food Substitution Modeling under a Nutrient Profile Model</title>
+      <link>https://doi.org/10.5683/SP4/XRXQ6H</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/XRXQ6H</guid>
+      <pubDate>Mon, 07 Dec 2026 22:40:41 +0000</pubDate>
+      <dc:creator>Jessri, Mahsa; Chen, Qiuyu Julia; Zhang, Xiaoyuan et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>This dataset supports the publication Comparing Automated Text-Matching and Natural Language Processing Approaches for Food Substitution Modeling under a Nutrient Profile Model and provides a validated framework for automating food substitution modeling to evaluate the dietary impact of public health policies. The dataset was developed from foods consumed in the 2015 Canadian Community Health…</description>
+    </item>
     <item>
       <title>Data used in "Gravity Current Effects on Near-bed Boundary Layer Structure"</title>
       <link>https://doi.org/10.5683/SP4/TPHIAF</link>
@@ -167,24 +185,6 @@
       <dc:creator>Barsky, Eugene</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This quick guide helps researchers write a concise, funder-ready data management plan (DMP) at the grant application (pre-award) stage. It was created by the University of British Columbia (UBC) Research Data Management team for graduate students, faculty and research teams in all disciplines. More and more funders ask for a DMP as part of the application. Under the Tri-Agency Research Data…</description>
-    </item>
-    <item>
-      <title>Data for: Patterns of carabid beetle and spider diversity, community composition and functional traits in semi-arid Okanagan vineyard and adjacent semi-natural habitats</title>
-      <link>https://doi.org/10.5683/SP4/KAARFR</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/KAARFR</guid>
-      <pubDate>Thu, 26 Nov 2026 18:42:47 +0000</pubDate>
-      <dc:creator>Friesen, Hannah; Mayes, Jessica; Ensing, David J. et al.</dc:creator>
-      <category>UBC General Research Data Collection</category>
-      <description>Agricultural expansion has contributed to habitat fragmentation and biodiversity loss, yet agricultural landscapes may support biodiversity by retaining and enhancing semi-natural habitats (SNH). Vineyard biodiversity research usually focuses on within-field communities, while few studies compare vineyard communities with those in adjacent SNH. Here, ground-dwelling carabid beetles (Carabidae)…</description>
-    </item>
-    <item>
-      <title>Data for: Ground-dwelling natural enemy abundance and diversity in relation to local management and landscape heterogeneity in semi-arid vineyards</title>
-      <link>https://doi.org/10.5683/SP4/AEB6NI</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/AEB6NI</guid>
-      <pubDate>Thu, 26 Nov 2026 18:42:07 +0000</pubDate>
-      <dc:creator>Friesen, Hannah; Mayes, Jessica; Ensing, David J. et al.</dc:creator>
-      <category>UBC General Research Data Collection</category>
-      <description>As vineyards expand into regions of high conservation value, identifying management practices that mitigate their impacts on biodiversity is increasingly important. Here, we explore how ground-dwelling natural enemies vary in relation to organic or conventional management, local vegetation complexity, and surrounding landscape heterogeneity. We sampled spiders (Arachnida: Araneae) and carabid…</description>
     </item>
   </channel>
 </rss>
