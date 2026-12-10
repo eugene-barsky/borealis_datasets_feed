@@ -5,7 +5,43 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:56:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:34:55 +0000</lastBuildDate>
+    <item>
+      <title>Supplemental Information for "Birding is like a gateway drug: A conceptual framework for transformation in human–nature relationships"</title>
+      <link>https://doi.org/10.5683/SP4/DMHFF6</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/DMHFF6</guid>
+      <pubDate>Thu, 10 Dec 2026 20:37:53 +0000</pubDate>
+      <dc:creator>Blackwell, Samantha E.M.; Eyster, Harold, N.; Satterfield, Terre et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>Humanity’s ability to address the eco-climate crisis depends, in part, on fostering harmonious relationships between people and nature. While nature connectedness is consistently associated with pro-environmental behaviours, less is known about how such relationships develop in adulthood and manifest in action. This study investigated the effects of adult participation in a community-based nest…</description>
+    </item>
+    <item>
+      <title>Data and code from: Recreational trampling restructures alpine plant communities in British Columbia's south coast: Resilience among graminoids, losses in shrubs, forbs and bryophytes</title>
+      <link>https://doi.org/10.5683/SP4/6P5ZQY</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/6P5ZQY</guid>
+      <pubDate>Thu, 10 Dec 2026 17:08:20 +0000</pubDate>
+      <dc:creator>Hewitt, Nina; MacLachlan, Teagan; English, Paul et al.</dc:creator>
+      <category>UBC Dryad2Dataverse</category>
+      <description>Abstract Alpine ecosystems face combined stressors of climate and land use changes, including increasing human trampling. Data on floristic responses to trampling are limited, particularly for cryptogams. We investigated the effects of trampling and other associated recreational impacts on vascular and non-vascular plant species in coast mountain heather meadows in T'ak't'ak'múy'in tl'a…</description>
+    </item>
+    <item>
+      <title>Data from: Weather, climate, and the rise and fall of an unprecedented outbreak of mountain pine beetle in Alberta’s Mountain Parks, 1999-2023</title>
+      <link>https://doi.org/10.5683/SP4/C18ITV</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/C18ITV</guid>
+      <pubDate>Thu, 10 Dec 2026 17:02:46 +0000</pubDate>
+      <dc:creator>Cooke, Barry; Brett, Roger; Olesinski, Jakub et al.</dc:creator>
+      <category>UBC Dryad2Dataverse</category>
+      <description>Abstract This dataset supports an analysis of mountain pine beetle (Dendroctonus ponderosae Hopkins) population dynamics in Jasper and Banff National Parks (JNP and BNP, respectively), during a major regional outbreak in the 2010s. Neither park undertook direct beetle control, providing a rare opportunity to examine outbreak processes in largely unmanaged landscapes. We compiled complementary…</description>
+    </item>
+    <item>
+      <title>University of British Columbia Borealis: data curator's checklist</title>
+      <link>https://doi.org/10.5683/SP4/2DIFTN</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/2DIFTN</guid>
+      <pubDate>Thu, 10 Dec 2026 16:43:50 +0000</pubDate>
+      <dc:creator>Barsky, Eugene</dc:creator>
+      <category>UBC Library Research Data Management Open Educational Resources</category>
+      <description>A two-page checklist for curators reviewing deposits to UBC Borealis, the University of British Columbia (UBC) collection in Borealis. Researchers can also use it before submitting their data for review, to make their dataset easier to find, understand, reuse and preserve. It covers what UBC Borealis curators look for before publication, as part of UBC Library's commitment to preserve published…</description>
+    </item>
     <item>
       <title>Supplementary Materials for: "Reconsidering Visual Constraints for Sign Language Communication"</title>
       <link>https://doi.org/10.5683/SP4/SXJ4QC</link>
@@ -149,42 +185,6 @@
       <dc:creator>Hodges, Nicola; Kraeutner, Sarah; Pond, AnnaMae et al.</dc:creator>
       <category>UBC General Research Data Collection</category>
       <description>The presence and amount of intermanual transfer informs about the nature of learning and what has been encoded following practice. Low transfer indicates that actions are strongly encoded in terms of their motor coordinates. There is debate about whether covert forms of practice, such as motor imagery and observational practice, lead to effector-specific encoding. Here we compared three groups,…</description>
-    </item>
-    <item>
-      <title>Replication Data for: Hidden diversity in tropical invertebrate communities associated with tank bromeliads</title>
-      <link>https://doi.org/10.5683/SP4/NFXP24</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/NFXP24</guid>
-      <pubDate>Mon, 30 Nov 2026 19:26:47 +0000</pubDate>
-      <dc:creator>Páez-Rosales, Nadia B.; Sandoval-Acuña, Pablo; Ware, Jessica L. et al.</dc:creator>
-      <category>Srivastava Lab</category>
-      <description>Tropical ecosystems and small organisms remain strongly underrepresented in biodiversity knowledge, despite containing much of the world's diversity. In freshwater invertebrate communities, most biodiversity data are derived from rapid assessments based on coarse morphological identifications, even though these systems often contain high levels of cryptic diversity. Using the invertebrate…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Data de-identification (Methods)</title>
-      <link>https://doi.org/10.5683/SP4/SZYQND</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/SZYQND</guid>
-      <pubDate>Fri, 27 Nov 2026 15:52:43 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This practical guide, created by the University of British Columbia (UBC) Library Research Data Management team, is the second part in a four‑part series on de-identifying and preparing sensitive data for responsible research use and sharing. Building on the concepts introduced in the first guide, Introduction to data de-identification, this guide focuses on applied manual techniques for…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Data de-identification (Introduction)</title>
-      <link>https://doi.org/10.5683/SP4/BNDP6Z</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/BNDP6Z</guid>
-      <pubDate>Fri, 27 Nov 2026 15:51:29 +0000</pubDate>
-      <dc:creator>Barsky, Eugene; Choy, Vanessa</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This practical guide, created by the University of British Columbia (UBC) Library Research Data Management team, is the first part of a four‑part series on anonymizing and preparing sensitive data for responsible research use and sharing. This introductory guide focuses on core concepts, terminology, and conceptual frameworks that underpin data de-identification practices across disciplines.…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Simplified data management plans (Pre-award)</title>
-      <link>https://doi.org/10.5683/SP4/KQMRBP</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/KQMRBP</guid>
-      <pubDate>Fri, 27 Nov 2026 15:49:51 +0000</pubDate>
-      <dc:creator>Barsky, Eugene</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This quick guide helps researchers write a concise, funder-ready data management plan (DMP) at the grant application (pre-award) stage. It was created by the University of British Columbia (UBC) Research Data Management team for graduate students, faculty and research teams in all disciplines. More and more funders ask for a DMP as part of the application. Under the Tri-Agency Research Data…</description>
     </item>
   </channel>
 </rss>
