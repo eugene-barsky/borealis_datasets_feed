@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:52:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:30:25 +0000</lastBuildDate>
+    <item>
+      <title>Individual differences in training predict how well dairy cows adjust to automatic milking</title>
+      <link>https://doi.org/10.5683/SP3/KIU3R6</link>
+      <guid isPermaLink="false">doi:10.5683/SP3/KIU3R6</guid>
+      <pubDate>Tue, 15 Dec 2026 19:10:54 +0000</pubDate>
+      <dc:creator>Qi, Isaac; Heinsius, Jennifer; von Keyserlingk, Marina A.G. et al.</dc:creator>
+      <category>UBC Animal Welfare Program Collection</category>
+      <description>Dairy cows transitioning to automatic milking systems (AMS) must learn to visit the unit voluntarily; cows that fail to do so must be fetched, increasing the risk of negative human-animal interactions. Delayed AMS visits also carry welfare consequences, including negative affective states that come with udder engorgement and reduced lying and feeding times. Understanding why some cows adapt…</description>
+    </item>
     <item>
       <title>Transitioning dairy cattle from parlor to automatic milking systems</title>
       <link>https://doi.org/10.5683/SP3/SXQZUP</link>
@@ -176,15 +185,6 @@
       <dc:creator>Vis-Dunbar, Mathew</dc:creator>
       <category>Biodiversity and Landscape Ecology Research Facility</category>
       <description>With an increase in demand for barrier free access to research data, as articulated in the FAIR Principles, there is a need to evaluate the FAIRness of research data deposits. Judging the FAIRness of any data deposit is both an objective and subjective process; the latter necessitating tools that are (i) contextualized to the goals of the data depositing activity, and (ii) descriptive in nature,…</description>
-    </item>
-    <item>
-      <title>Supplementary data for: "The Paradox of Progress: dairy value chain actors' perspectives on cow-calf contact and industry-level change"</title>
-      <link>https://doi.org/10.5683/SP4/EJQSBT</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/EJQSBT</guid>
-      <pubDate>Wed, 02 Dec 2026 16:45:02 +0000</pubDate>
-      <dc:creator>Bolton, Sarah; Morabito, Emily; Kotwal, Viya et al.</dc:creator>
-      <category>UBC General Research Data Collection</category>
-      <description>Cow-calf contact (CCC) dairy systems are receiving increasing attention on account of potential benefits to public acceptance and animal welfare. However, implementation of these systems presents challenges when it comes to technical feasibility and profitability. We conducted semi-structured interviews with Canadian dairy value chain actors, seeking to understand how participants understand CCC…</description>
     </item>
   </channel>
 </rss>
