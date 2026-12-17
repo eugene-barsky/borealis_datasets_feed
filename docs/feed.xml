@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:30:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:57:56 +0000</lastBuildDate>
+    <item>
+      <title>Transcriptome assemblies of &lt;em&gt;Urceolus spukani&lt;/em&gt; sp. nov. (Euglenida; Euglenozoa)</title>
+      <link>https://doi.org/10.5683/SP4/2NAZMN</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/2NAZMN</guid>
+      <pubDate>Thu, 17 Dec 2026 07:21:55 +0000</pubDate>
+      <dc:creator>Palka, Maia Veronica; Lax, Gordon; Trainer, Sivanna Q. et al.</dc:creator>
+      <category>UBC Dryad2Dataverse</category>
+      <description>Abstract Euglenids form a diverse group of eukaryotic microbial flagellates that inhabit marine, freshwater, and soil environments and include both photosynthetic and heterotrophic lineages. Predatory euglenids, particularly those closely related to photosynthetic euglenids (i.e., euglenophytes), remain poorly characterized with ultrastructural and molecular data. For example, Urceolus is a…</description>
+    </item>
     <item>
       <title>Individual differences in training predict how well dairy cows adjust to automatic milking</title>
       <link>https://doi.org/10.5683/SP3/KIU3R6</link>
@@ -176,15 +185,6 @@
       <dc:creator>Sandhu, Pawanjit K; Gaudet, Daniel; Solonenka, Julia T et al.</dc:creator>
       <category>UBC General Research Data Collection</category>
       <description>Non-protein amino acids (npAAs) are metabolites characterized by a common NHx-R-COOH motif that play significant roles in signaling, nitrogen storage, metabolism and ecosystem interactions. Plants are estimated to produce hundreds of npAAs, however exact diversity, distribution and prevalence remain unknown. Using ultra-high-performance liquid-chromatography tandem mass spectrometry (UHPLC-MS/MS)…</description>
-    </item>
-    <item>
-      <title>Checklist for Research Publication Data Deposits</title>
-      <link>https://doi.org/10.5683/SP4/W1XLYD</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/W1XLYD</guid>
-      <pubDate>Wed, 02 Dec 2026 17:15:19 +0000</pubDate>
-      <dc:creator>Vis-Dunbar, Mathew</dc:creator>
-      <category>Biodiversity and Landscape Ecology Research Facility</category>
-      <description>With an increase in demand for barrier free access to research data, as articulated in the FAIR Principles, there is a need to evaluate the FAIRness of research data deposits. Judging the FAIRness of any data deposit is both an objective and subjective process; the latter necessitating tools that are (i) contextualized to the goals of the data depositing activity, and (ii) descriptive in nature,…</description>
     </item>
   </channel>
 </rss>
