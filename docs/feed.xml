@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:57:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:56:14 +0000</lastBuildDate>
+    <item>
+      <title>Replication Data for: Detecting dyadic associations in dairy cattle using an electronic feeding system</title>
+      <link>https://doi.org/10.5683/SP4/RMVJJX</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/RMVJJX</guid>
+      <pubDate>Fri, 18 Dec 2026 15:29:58 +0000</pubDate>
+      <dc:creator>Foris, Borbala; Holzer, Simone; Sheng, Kehan Sky et al.</dc:creator>
+      <category>UBC General Research Data Collection</category>
+      <description>Cattle are herd animals that synchronize feeding behavior and form social relationships. Technology is increasingly used to monitor feeding behavior but most research so far has focused on assessing when and where cows feed, with little attention to how group dynamics influence individual’s feeding patterns. Using electronic feeder data from 2 indoor housed groups of 48 dairy cows, we…</description>
+    </item>
     <item>
       <title>Transcriptome assemblies of &lt;em&gt;Urceolus spukani&lt;/em&gt; sp. nov. (Euglenida; Euglenozoa)</title>
       <link>https://doi.org/10.5683/SP4/2NAZMN</link>
@@ -176,15 +185,6 @@
       <dc:creator>Barsky, Eugene</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>This comprehensive guide helps researchers write a detailed data management plan (DMP) at the post-funding stage. It was created by the University of British Columbia (UBC) Research Data Management team for graduate students, faculty and research teams in all disciplines. Under the DMP Assistant, the free, bilingual tool maintained by the Digital Research Alliance of Canada. Its eight focused…</description>
-    </item>
-    <item>
-      <title>Supplemental Data for: Diversity of non-protein amino acids across plants is associated with growth conditions and life-history strategies more than phylogenetic relatedness.</title>
-      <link>https://doi.org/10.5683/SP4/RRWAHO</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/RRWAHO</guid>
-      <pubDate>Wed, 02 Dec 2026 22:50:10 +0000</pubDate>
-      <dc:creator>Sandhu, Pawanjit K; Gaudet, Daniel; Solonenka, Julia T et al.</dc:creator>
-      <category>UBC General Research Data Collection</category>
-      <description>Non-protein amino acids (npAAs) are metabolites characterized by a common NHx-R-COOH motif that play significant roles in signaling, nitrogen storage, metabolism and ecosystem interactions. Plants are estimated to produce hundreds of npAAs, however exact diversity, distribution and prevalence remain unknown. Using ultra-high-performance liquid-chromatography tandem mass spectrometry (UHPLC-MS/MS)…</description>
     </item>
   </channel>
 </rss>
