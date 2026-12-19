@@ -5,7 +5,16 @@
     <link>https://borealisdata.ca/dataverse/ubc</link>
     <description>The newest datasets published in the UBC collection on Borealis.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:05:35 +0000</lastBuildDate>
+    <item>
+      <title>Replication Data for: An assessment of biodiversity data shortfalls for ectomycorrhizal fungi in Canada</title>
+      <link>https://doi.org/10.5683/SP4/7OCIB2</link>
+      <guid isPermaLink="false">doi:10.5683/SP4/7OCIB2</guid>
+      <pubDate>Sat, 19 Dec 2026 00:02:48 +0000</pubDate>
+      <dc:creator>Pither, Jason</dc:creator>
+      <category>Biodiversity and Landscape Ecology Research Facility</category>
+      <description>This repo houses the reproducible analysis pipeline and manuscript sources for "An assessment of biodiversity data shortfalls for ectomycorrhizal fungi in Canada". The pipeline quantifies the seven Hortal et al. (2015) biodiversity shortfalls (Linnean, Wallacean, Prestonian, Darwinian, Raunkiæran, Hutchinsonian, Eltonian) for ectomycorrhizal (EcM) fungi in Canada, using publicly accessible…</description>
+    </item>
     <item>
       <title>Replication Data for: Detecting dyadic associations in dairy cattle using an electronic feeding system</title>
       <link>https://doi.org/10.5683/SP4/RMVJJX</link>
@@ -176,15 +185,6 @@
       <dc:creator>Barsky, Eugene</dc:creator>
       <category>UBC Library Research Data Management Open Educational Resources</category>
       <description>These guidelines explain when and how datasets can be deaccessioned, removed or suppressed from UBC Borealis, and who makes those decisions. They distinguish the two levels of deaccession that Borealis allows. UBC's institutional administrators can deaccession a dataset or one of its versions, which hides its files and detailed metadata but keeps a public tombstone page with the citation and the…</description>
-    </item>
-    <item>
-      <title>University of British Columbia Library guide: Comprehensive data management plans (Post-award)</title>
-      <link>https://doi.org/10.5683/SP4/6HDO1Z</link>
-      <guid isPermaLink="false">doi:10.5683/SP4/6HDO1Z</guid>
-      <pubDate>Wed, 02 Dec 2026 23:11:33 +0000</pubDate>
-      <dc:creator>Barsky, Eugene</dc:creator>
-      <category>UBC Library Research Data Management Open Educational Resources</category>
-      <description>This comprehensive guide helps researchers write a detailed data management plan (DMP) at the post-funding stage. It was created by the University of British Columbia (UBC) Research Data Management team for graduate students, faculty and research teams in all disciplines. Under the DMP Assistant, the free, bilingual tool maintained by the Digital Research Alliance of Canada. Its eight focused…</description>
     </item>
   </channel>
 </rss>
